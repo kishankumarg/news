@@ -1,0 +1,241 @@
+/* =====================================
+   MONEYWISE NEWS HUB - COMPONENTS
+===================================== */
+
+/* NEWS TABS */
+
+.news-tab {
+    padding: 13px 28px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+
+    background: var(--bg-card);
+
+    color: var(--text-secondary);
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+}
+
+.news-tab:hover {
+    border-color: var(--accent-green);
+    color: var(--text-primary);
+}
+
+.news-tab.active {
+    background: var(--accent-green);
+    color: #071A18;
+    border-color: var(--accent-green);
+}
+
+/* SECTOR FILTER BUTTONS */
+
+.sector-btn {
+    padding: 9px 17px;
+
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 25px;
+
+    color: var(--text-secondary);
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: var(--transition);
+}
+
+.sector-btn:hover {
+    border-color: var(--accent-green);
+    color: var(--accent-green);
+}
+
+.sector-btn.active {
+    background: rgba(16, 185, 129, 0.15);
+
+    border-color: var(--accent-green);
+
+    color: var(--accent-green);
+}
+
+/* SEARCH INPUT */
+
+.search-input {
+    width: 100%;
+
+    padding: 16px 20px;
+
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+
+    color: var(--text-primary);
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: var(--transition);
+}
+
+.search-input:focus {
+    border-color: var(--accent-green);
+
+    box-shadow:
+        0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.search-input::placeholder {
+    color: var(--text-secondary);
+}
+
+/* ARTICLE CARDS */
+
+.news-card,
+.historical-card {
+    background: var(--bg-card);
+
+    border: 1px solid var(--border-color);
+
+    border-radius: 13px;
+
+    padding: 24px;
+
+    transition: var(--transition);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 12px;
+}
+
+.news-card:hover,
+.historical-card:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--accent-green);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ARTICLE SECTOR LABEL */
+
+.news-card span,
+.historical-card span {
+    display: inline-block;
+
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    background: rgba(16, 185, 129, 0.12);
+
+    color: var(--accent-green);
+
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* ARTICLE TITLE */
+
+.news-card h3,
+.historical-card h3 {
+    color: var(--text-primary);
+
+    font-size: 19px;
+
+    line-height: 1.4;
+}
+
+/* ARTICLE SUMMARY */
+
+.news-card p,
+.historical-card p {
+    color: var(--text-secondary);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+/* ARTICLE DATE AND PUBLISHER */
+
+.article-meta {
+    color: var(--accent-gold);
+
+    font-size: 12px;
+}
+
+/* READ MORE */
+
+.news-card a,
+.historical-card a {
+    display: inline-block;
+
+    margin-top: auto;
+    padding-top: 10px;
+
+    color: var(--accent-green);
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: var(--transition);
+}
+
+.news-card a:hover,
+.historical-card a:hover {
+    color: var(--accent-gold);
+}
+
+/* EMPTY STATE */
+
+.empty-state {
+    text-align: center;
+
+    padding: 45px 20px;
+
+    color: var(--text-secondary);
+
+    background: var(--bg-card);
+
+    border-radius: 12px;
+
+    border: 1px dashed var(--border-color);
+
+    grid-column: 1 / -1;
+}
+
+/* ARTICLE IMAGES */
+
+.news-card img,
+.historical-card img {
+    width: 100%;
+    height: 180px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--accent-gold);
+    outline-offset: 3px;
+}

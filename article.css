@@ -1,0 +1,141 @@
+.article-page {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    min-height: 65vh;
+}
+
+.back-link {
+    display: inline-block;
+    color: #10b981;
+    text-decoration: none;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.article-sector {
+    color: #10b981;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+#full-article h1 {
+    color: #ffffff;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.article-meta {
+    color: #a1a1aa;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+.article-summary {
+    color: #e5e7eb;
+    font-size: 1.15rem;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+#full-article h2 {
+    color: #d4af37;
+    font-size: 1.5rem;
+    margin: 30px 0 12px;
+}
+
+#full-article p {
+    line-height: 1.8;
+}
+
+.article-source {
+    border-top: 1px solid #374151;
+    margin-top: 40px;
+    padding-top: 20px;
+    color: #a1a1aa;
+}
+
+.article-source a {
+    color: #10b981;
+    text-decoration: none;
+}
+
+.article-source a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .article-page {
+        padding: 20px;
+        margin: 25px auto;
+    }
+}
+
+.article-content {
+    margin-top: 25px;
+}
+
+.article-content p {
+    color: #d1d5db;
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin-bottom: 22px;
+    text-align: justify;
+}
+
+@media (max-width: 600px) {
+    .article-content p {
+        font-size: 1rem;
+        text-align: left;
+    }
+}
+
+.article-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 45px;
+    padding-top: 25px;
+    border-top: 1px solid #374151;
+}
+
+.article-navigation a {
+    color: #10b981;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.article-navigation a:hover {
+    color: #d4af37;
+}
+
+@media (max-width: 600px) {
+    .article-navigation {
+        flex-direction: column;
+    }
+}
+
+.share-article-btn {
+    margin-top: 25px;
+    padding: 12px 22px;
+    background: #10b981;
+    color: #071b18;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.share-article-btn:hover {
+    background: #d4af37;
+    transform: translateY(-2px);
+}
